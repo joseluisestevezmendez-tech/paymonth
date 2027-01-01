@@ -217,6 +217,8 @@ body{padding-bottom:78px}
 #tabs{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;inset:auto 0 0;background:var(--bg);border-top:1.5px solid var(--linea);padding:4px 6px max(8px,env(safe-area-inset-bottom));z-index:4}
 #tabs button{border:0;background:none;display:grid;justify-items:center;gap:1px;font-size:13px;min-height:54px;padding:4px 0;border-radius:12px;color:var(--suave)}#tabs button[aria-current=true]{background:var(--pest);color:var(--sobrepest);font-weight:800}
 #dlg.conTabs[open]{display:flex;flex-direction:column}#dlg.conTabs #fDlg{flex:1 0 auto;align-content:start}#dlg.conTabs #tabs{position:sticky;bottom:0;inset-inline:auto;margin:0 -16px;flex:none}#dlg.conTabs .pieD{bottom:calc(59px + max(8px,env(safe-area-inset-bottom)))}
+/* lo último de cada ventana queda entero, por encima de la barra del iPhone */
+#dlg:not(.conTabs) .pieD{padding-bottom:max(14px,env(safe-area-inset-bottom))}#dlg:not(:has(.pieD)) #fDlg{padding-bottom:max(24px,calc(env(safe-area-inset-bottom) + 10px))}#dlg.conTabs:not(:has(.pieD)) #fDlg{padding-bottom:20px}
 #tabs svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 body #toast{bottom:86px;border-radius:18px;font-size:15px;padding:8px 10px;gap:6px}#toast span{flex:1 1 55%;padding-left:6px}#toast button{padding-inline:12px;font-size:15px;order:2;flex:1 0 auto}#toast button:last-child{order:1;flex:none}
 #dlg{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;border-radius:0;padding:18px 16px 0}#dlg h2{font-size:26px}
